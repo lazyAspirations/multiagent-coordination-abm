@@ -1,0 +1,62 @@
+[
+  {
+    "mode": "random",
+    "completed_mean": 59.55,
+    "completed_sd": 7.930454291095681,
+    "expired_mean": 32.3,
+    "expired_sd": 5.676359099949451,
+    "total_reward_mean": 180.0,
+    "total_reward_sd": 31.07037851479495,
+    "mean_response_time_mean": 17.208719040193433,
+    "mean_response_time_sd": 2.4057624600113656,
+    "messages_mean": 0.0,
+    "messages_sd": 0.0,
+    "fairness_jain_mean": 0.861206023281218,
+    "fairness_jain_sd": 0.053306122982459216
+  },
+  {
+    "mode": "greedy",
+    "completed_mean": 97.5,
+    "completed_sd": 10.76299703907596,
+    "expired_mean": 1.6,
+    "expired_sd": 1.7888543819998317,
+    "total_reward_mean": 297.4,
+    "total_reward_sd": 38.711347445582824,
+    "mean_response_time_mean": 5.137488264612325,
+    "mean_response_time_sd": 1.0270966314647791,
+    "messages_mean": 0.0,
+    "messages_sd": 0.0,
+    "fairness_jain_mean": 0.8981117932916606,
+    "fairness_jain_sd": 0.05048513779557971
+  },
+  {
+    "mode": "contract_net",
+    "completed_mean": 100.2,
+    "completed_sd": 6.542170893518451,
+    "expired_mean": 1.1,
+    "expired_sd": 1.1192102478745307,
+    "total_reward_mean": 303.2,
+    "total_reward_sd": 21.01277806729189,
+    "mean_response_time_mean": 5.075739380259176,
+    "mean_response_time_sd": 0.6808634988821171,
+    "messages_mean": 692.9,
+    "messages_sd": 59.270921245271346,
+    "fairness_jain_mean": 0.9052716218955992,
+    "fairness_jain_sd": 0.04029584041799829
+  },
+  {
+    "mode": "adaptive",
+    "completed_mean": 97.15,
+    "completed_sd": 10.653761381734968,
+    "expired_mean": 1.5,
+    "expired_sd": 1.7917941611104422,
+    "total_reward_mean": 297.9,
+    "total_reward_sd": 38.849100782115244,
+    "mean_response_time_mean": 5.1732893119093974,
+    "mean_response_time_sd": 1.0253575022938446,
+    "messages_mean": 60.9,
+    "messages_sd": 40.96070003513638,
+    "fairness_jain_mean": 0.894226431053514,
+    "fairness_jain_sd": 0.048811350419824304
+  }
+]
